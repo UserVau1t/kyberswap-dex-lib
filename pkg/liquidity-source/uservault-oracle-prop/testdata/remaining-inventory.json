@@ -1,0 +1,99 @@
+{
+  "sourceBlock": 126065220,
+  "sourceHash": "0x0fb868b4d79a80bcec8c20f3ebe4f335113fde5e453625543d189c1523f1a076",
+  "state": {
+    "chainId": 31337,
+    "block": 10,
+    "hash": "0x754be2aebbe85015c48ebe9bc22f488b7da686d7cac83fcb04ab1168d6b784c0",
+    "market": "0x5392A33F7F677f59e833FEBF4016cDDD88fF9E67",
+    "base": "0x33e8a3E73bfeB324A40164730c3659827f2cd3E8",
+    "quote": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+    "rate": [
+      "432293913344161",
+      "4611686018427387904000000000000"
+    ],
+    "tiers": [
+      {
+        "fee": 100,
+        "buy": "20000000",
+        "sell": "100000000000000000000000"
+      },
+      {
+        "fee": 300,
+        "buy": "200000000",
+        "sell": "1000000000000000000000000"
+      }
+    ],
+    "fixedFees": true,
+    "version": "3",
+    "expires": 1795996063,
+    "priceRevision": "126065220",
+    "sourceBlock": 126065220,
+    "sourceHash": "0x0fb868b4d79a80bcec8c20f3ebe4f335113fde5e453625543d189c1523f1a076",
+    "timestamp": 1795996018
+  },
+  "cases": [
+    {
+      "tokenIn": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "tokenOut": "0x33e8a3e73bfeb324a40164730c3659827f2cd3e8",
+      "swaps": [
+        {
+          "request": "15000000",
+          "spent": "15000000",
+          "received": "157300104119105459516172",
+          "levels": [
+            100,
+            300
+          ],
+          "reserves": [
+            "0",
+            "942699895880894540483828"
+          ]
+        },
+        {
+          "request": "20000000",
+          "spent": "20000000",
+          "received": "207144480193900607833007",
+          "levels": [
+            300
+          ],
+          "reserves": [
+            "0",
+            "735555415686993932650821"
+          ]
+        }
+      ]
+    },
+    {
+      "tokenIn": "0x33e8a3e73bfeb324a40164730c3659827f2cd3e8",
+      "tokenOut": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "swaps": [
+        {
+          "request": "250000000000000000000000",
+          "spent": "250000000000000000000000",
+          "received": "23131657",
+          "levels": [
+            100,
+            300
+          ],
+          "reserves": [
+            "1",
+            "196565301"
+          ]
+        },
+        {
+          "request": "100000000000000000000000",
+          "spent": "100000000000000000000000",
+          "received": "9092662",
+          "levels": [
+            300
+          ],
+          "reserves": [
+            "1",
+            "187191422"
+          ]
+        }
+      ]
+    }
+  ]
+}

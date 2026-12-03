@@ -402,6 +402,7 @@ const (
 	ExchangeVooi                        = "vooi"
 	ExchangeWagyuSwap                   = "wagyuswap"
 	ExchangeWasabiProp                  = "wasabi-prop"
+	ExchangeUserVaultOracleProp         = "uservault-oracle-prop"
 	ExchangeWault                       = "wault"
 	ExchangeWBETH                       = "wbeth"
 	ExchangeWildcard                    = "wildcard"
@@ -428,6 +429,7 @@ const (
 )
 
 var RFQSourceSet = map[Exchange]struct{}{
+	ExchangeUserVaultOracleProp:   {},
 	ExchangeKyberSwapLimitOrderDS: {},
 	ExchangeLO1inch:               {},
 
@@ -488,44 +490,45 @@ func NeedsFallbackSource[T ~string](exchange T) bool {
 
 // PropAMMSourceSet is ordered by integration time (oldest first).
 var PropAMMSourceSet = map[Exchange]struct{}{
-	ExchangeTessera:            {},
-	ExchangeElfomofi:           {},
-	ExchangeWildcard:           {},
-	ExchangeKipseliProp:        {},
-	ExchangeWasabiProp:         {},
-	ExchangeObric:              {},
-	ExchangePoe:                {},
-	ExchangeFermi:              {},
-	ExchangeCapricornPamm:      {},
-	ExchangeKipseliPamm:        {},
-	ExchangeBopAMM:             {},
-	ExchangeCaliberProp:        {},
-	ExchangeKaliberProp:        {},
-	ExchangeKaliberRwaProp:     {},
-	Exchange1010Prop:           {},
-	ExchangeGhost:              {},
-	ExchangeMetricPropAMM:      {},
-	ExchangeFermiProp:          {},
-	ExchangeUniswapV4AegisProp: {},
-	ExchangeFluxProp:           {},
-	ExchangeTitanProp:          {},
-	ExchangeParityProp:         {},
-	ExchangePrismProp:          {},
-	ExchangeMantaProp:          {},
-	ExchangeTideFiProp:         {},
-	ExchangeThogProp:           {},
-	ExchangeSpireProp:          {},
-	ExchangeUSCoreProp:         {},
-	ExchangeNemoProp:           {},
-	ExchangeBTRProp:            {},
-	ExchangeUniswapV4HyFiProp:  {},
-	ExchangeLiquidFiProp:       {},
-	ExchangeBiconomyProp:       {},
-	ExchangeDaikonProp:         {},
-	ExchangeStelaxisProp:       {},
-	ExchangeEfraProp:           {},
-	ExchangeRhammProp:          {},
-	ExchangeNightlyProp:        {},
+	ExchangeUserVaultOracleProp: {},
+	ExchangeTessera:             {},
+	ExchangeElfomofi:            {},
+	ExchangeWildcard:            {},
+	ExchangeKipseliProp:         {},
+	ExchangeWasabiProp:          {},
+	ExchangeObric:               {},
+	ExchangePoe:                 {},
+	ExchangeFermi:               {},
+	ExchangeCapricornPamm:       {},
+	ExchangeKipseliPamm:         {},
+	ExchangeBopAMM:              {},
+	ExchangeCaliberProp:         {},
+	ExchangeKaliberProp:         {},
+	ExchangeKaliberRwaProp:      {},
+	Exchange1010Prop:            {},
+	ExchangeGhost:               {},
+	ExchangeMetricPropAMM:       {},
+	ExchangeFermiProp:           {},
+	ExchangeUniswapV4AegisProp:  {},
+	ExchangeFluxProp:            {},
+	ExchangeTitanProp:           {},
+	ExchangeParityProp:          {},
+	ExchangePrismProp:           {},
+	ExchangeMantaProp:           {},
+	ExchangeTideFiProp:          {},
+	ExchangeThogProp:            {},
+	ExchangeSpireProp:           {},
+	ExchangeUSCoreProp:          {},
+	ExchangeNemoProp:            {},
+	ExchangeBTRProp:             {},
+	ExchangeUniswapV4HyFiProp:   {},
+	ExchangeLiquidFiProp:        {},
+	ExchangeBiconomyProp:        {},
+	ExchangeDaikonProp:          {},
+	ExchangeStelaxisProp:        {},
+	ExchangeEfraProp:            {},
+	ExchangeRhammProp:           {},
+	ExchangeNightlyProp:         {},
 }
 
 func IsPropAMMSource[T ~string](exchange T) bool {

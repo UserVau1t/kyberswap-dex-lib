@@ -217,6 +217,7 @@ import (
 	uscoreprop "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/uscore-prop"
 	usd_ai "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/usd-ai"
 	"github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/usd0pp"
+	uservault "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/uservault-oracle-prop"
 	valantisstex "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/valantis-stex"
 	velocorev2cpmm "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/velocore-v2/cpmm"
 	velocorev2wombatstable "github.com/KyberNetwork/kyberswap-dex-lib/pkg/liquidity-source/velocore-v2/wombat-stable"
@@ -513,6 +514,7 @@ type Types struct {
 	SomeswapV2                 string
 	SpireProp                  string
 	WasabiProp                 string
+	UserVaultOracleProp        string
 	Whlp                       string
 	Obric                      string
 	Printr                     string
@@ -790,6 +792,7 @@ var (
 		SomeswapV2:                 someswapv2.DexType,
 		SpireProp:                  spireprop.DexType,
 		WasabiProp:                 wasabiprop.DexType,
+		UserVaultOracleProp:        uservault.DexType,
 		Whlp:                       whlp.DexType,
 		Obric:                      obric.DexType,
 		Printr:                     printr.DexType,
